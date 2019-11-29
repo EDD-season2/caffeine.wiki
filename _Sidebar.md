@@ -1,3 +1,7 @@
+컨벤션
+
+* [팀 규칙](https://github.com/EDD-season2/caffeine/wiki/EDD-season-2-Wiki)
+
 회의록
 
 * [11. 28](https://github.com/EDD-season2/caffeine/wiki/2019.11.28-%EC%98%A4%EC%A0%84-%ED%9A%8C%EC%9D%98)
