@@ -1,3 +1,7 @@
+회의록
+
+* [11. 28](https://github.com/EDD-season2/caffeine/wiki/2019.11.28-%EC%98%A4%EC%A0%84-%ED%9A%8C%EC%9D%98)
+
 공유
 
 * [Vue.js 학습 참고자료](https://github.com/EDD-season2/caffeine/wiki/%5B%EA%B3%B5%EC%9C%A0%5D-Vue.js-%ED%95%99%EC%8A%B5%ED%95%A0-%EB%95%8C-%EC%B0%B8%EA%B3%A0%ED%95%9C-%EC%9E%90%EB%A3%8C%EB%93%A4-%EA%B3%B5%EC%9C%A0)
