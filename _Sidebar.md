@@ -8,6 +8,8 @@
 
 공유
 
+* [공유 자료 예시](https://github.com/EDD-season2/caffeine/wiki/%EC%9E%90%EB%A3%8C-%EA%B3%B5%EC%9C%A0--%EC%98%88%EC%8B%9C)
+
 * [Vue.js 학습 참고자료](https://github.com/EDD-season2/caffeine/wiki/%5B%EA%B3%B5%EC%9C%A0%5D-Vue.js-%ED%95%99%EC%8A%B5%ED%95%A0-%EB%95%8C-%EC%B0%B8%EA%B3%A0%ED%95%9C-%EC%9E%90%EB%A3%8C%EB%93%A4-%EA%B3%B5%EC%9C%A0)
 
 * [Intellij 인덴트 조정](https://github.com/EDD-season2/caffeine/wiki/%5B%EA%B3%B5%EC%9C%A0%5D-intellij-%EC%9D%B8%EB%8D%B4%ED%8A%B8-%EC%88%98%EC%A0%95%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)
