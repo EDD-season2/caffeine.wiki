@@ -1,2 +1,2 @@
-## Preferences -> Editor -> Code Style -> Javascript -> Indent
+## Preferences -> Editor -> Code Style -> Java -> Indent
 
