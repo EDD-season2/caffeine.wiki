@@ -5,6 +5,7 @@
 회의록
 
 * [11. 28](https://github.com/EDD-season2/caffeine/wiki/2019.11.28-%EC%98%A4%EC%A0%84-%ED%9A%8C%EC%9D%98)
+* [12. 06](https://github.com/EDD-season2/caffeine/wiki/12.06-%ED%9A%8C%EC%9D%98)
 
 공유
 
