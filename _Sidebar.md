@@ -19,3 +19,7 @@
 회고록
 
 * [2019.12.06](https://github.com/EDD-season2/caffeine/wiki/%5B2019.12.06%5D)
+
+Todo
+
+* [2주차 예상 Todo](https://github.com/EDD-season2/caffeine/wiki/2%EC%A3%BC%EC%B0%A8-Todo)
