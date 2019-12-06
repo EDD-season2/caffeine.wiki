@@ -17,3 +17,5 @@
 * [GitHub packages로 배포하기](https://github.com/EDD-season2/caffeine/wiki/GitHub-packages%EB%A1%9C-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0)
 
 회고록
+
+* [2019.12.06](https://github.com/EDD-season2/caffeine/wiki/%5B2019.12.06%5D)
