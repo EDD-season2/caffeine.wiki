@@ -17,7 +17,7 @@
 
 * [GitHub packages로 배포하기](https://github.com/EDD-season2/caffeine/wiki/GitHub-packages%EB%A1%9C-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0)
 
-* hello
+* [주문자 프론트 관련](https://github.com/EDD-season2/caffeine/wiki/%EC%A3%BC%EB%AC%B8%EC%9E%90-%ED%94%84%EB%A1%A0%ED%8A%B8-%EA%B4%80%EB%A0%A8)
     * hello
 
 회고록
