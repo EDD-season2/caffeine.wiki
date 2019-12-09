@@ -2,6 +2,7 @@
 
 ### 모든 매장 조회
 
+```json
 response.body = "[
   {
     "id": 1,
@@ -39,3 +40,4 @@ response.body = "[
     "phone": "02-758-8652"
   }
 ]"
+```
