@@ -22,7 +22,7 @@
     * [사용하는 api 데이터 예시](https://github.com/EDD-season2/caffeine/wiki/%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-api-%EB%8D%B0%EC%9D%B4%ED%84%B0-(%EC%98%88%EC%8B%9C-%ED%8F%AC%EB%A7%B7))
 
 * [매장 백엔드 관련]
-    * [매장 백엔드 API] (https://github.com/EDD-season2/caffeine/wiki/Shop-API-%EC%98%88%EC%8B%9C-(caffeine-be)) 
+    * [매장 백엔드 API](https://github.com/EDD-season2/caffeine/wiki/Shop-API-%EC%98%88%EC%8B%9C-(caffeine-be)) 
 
 회고록
 
