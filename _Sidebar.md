@@ -35,3 +35,7 @@
 Todo
 
 * [2주차 예상 Todo](https://github.com/EDD-season2/caffeine/wiki/2%EC%A3%BC%EC%B0%A8-Todo)
+
+링크
+
+* [API REST Docs](https://edd-season2.github.io/caffeine-be/)
