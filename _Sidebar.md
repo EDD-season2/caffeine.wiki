@@ -39,3 +39,4 @@ Todo
 링크
 
 * [API REST Docs](https://edd-season2.github.io/caffeine-be/)
+* [커버리지 리포트](https://codecov.io/gh/EDD-season2/caffeine-be)
