@@ -27,6 +27,8 @@
 
 * [매장 백엔드 관련]
     * [매장 백엔드 API](https://github.com/EDD-season2/caffeine/wiki/Shop-API-%EC%98%88%EC%8B%9C-(caffeine-be)) 
+* [배포 관련]
+    * [배포 과정](https://github.com/EDD-season2/caffeine/wiki/%EB%B0%B0%ED%8F%AC-%EA%B3%BC%EC%A0%95-%EC%A0%95%EB%A6%AC)
 
 회고록
 
