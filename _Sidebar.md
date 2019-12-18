@@ -24,6 +24,7 @@
 * [주문자 프론트 관련](https://github.com/EDD-season2/caffeine/wiki/%EC%A3%BC%EB%AC%B8%EC%9E%90-%ED%94%84%EB%A1%A0%ED%8A%B8-%EA%B4%80%EB%A0%A8)
     * [크롬에서 모바일화면 테스트하기](https://github.com/EDD-season2/caffeine/wiki/%ED%81%AC%EB%A1%AC%EC%97%90%EC%84%9C-%EB%AA%A8%EB%B0%94%EC%9D%BC-%ED%99%94%EB%A9%B4-%ED%85%8C%EC%8A%A4%ED%8A%B8%ED%95%98%EA%B8%B0)
     * [사용하는 api 데이터 예시](https://github.com/EDD-season2/caffeine/wiki/%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-api-%EB%8D%B0%EC%9D%B4%ED%84%B0-(%EC%98%88%EC%8B%9C-%ED%8F%AC%EB%A7%B7))
+    * [주문자 관련 이슈 정리](https://github.com/EDD-season2/caffeine/wiki/%5BFE-Customer%5D-%EC%9D%B4%EC%8A%88-%EB%AA%A8%EC%9D%8C)
 
 * [매장 백엔드 관련]
     * [매장 백엔드 API](https://github.com/EDD-season2/caffeine/wiki/Shop-API-%EC%98%88%EC%8B%9C-(caffeine-be)) 
