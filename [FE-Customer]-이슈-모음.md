@@ -52,3 +52,24 @@ EC2 에 올렸을 때, 제대로 동작하지 않는 문제
 
 **관련 로그**
 [caffeine-be 관련 로그](https://github.com/EDD-season2/caffeine/wiki/%5B%EC%A3%BC%EB%AC%B8%EC%9E%90-%EC%95%8C%EB%A6%BC-%EB%B2%84%EA%B7%B8-%EA%B4%80%EB%A0%A8%5D-caffeine-be-%EB%A1%9C%EA%B7%B8)
+
+### [FE-customer] 화면에 네비게이션 바 추가 (뒤로가기 + 장바구니 + 조회) (#3)
+
+**이슈와 관련된 문제를 적어주세요. (무엇때문에/왜 이 기능이 추가/수정 되야하는지) 문제 상황을 구체적으로 적어주세요.  **
+
+- 무엇때문에 이 기능이 추가되어야 하는지
+    - 주문자들은 대게 모바일 환경에서 접속
+- 어떤 기능이 필요한지
+    - [x] 네비게이션 바 구성
+        - [x] 뒤로 가기 구현
+        - [x] 장바구니 추가 (기능구현은 다른 이슈로 추가할 예정)
+    - [x] 화면에서 사용할 색상 정하기 (각 화면에서 통일성이 느껴지도록)
+
+**해결 방안에 대해서 적어주세요. (+ 추가/수정된 기능목록)**
+- [x] vuetify-toolbars 사용하기
+- [x] vuerouter 를 사용해서 뒤로가기 구현
+- [x] material design 에서 색상 찾기 (내가 결정한 색상과.. 그나마 비슷한 색상을 가진 css 클래스 활용)
+ 
+**관련된 추가적인 문맥이 있으면 적어주세요. **
+- 내가 나름대로 정해본 화면 색상
+    -https://github.com/eunsukko/TIL/blob/master/201912/caffeine/design/customer/color.md
