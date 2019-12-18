@@ -25,3 +25,30 @@
 - CartPage 구현
 - caffeine-be 서버와 연동
     - 주문관련 api 에서 여러 메뉴를 보낼 수 있도록 지원
+
+
+### [FE-customer] 알림 연동시 제대로 동작하지 않는 문제 (#15)
+
+**이슈와 관련된 문제를 적어주세요. (무엇때문에/왜 이 기능이 추가/수정 되야하는지) 문제 상황을 구체적으로 적어주세요.**
+
+EC2 에 올렸을 때, 제대로 동작하지 않는 문제
+- 주문자 페이지가 마비되는 문제
+
+원인파악
+- 주문자 페이지
+    - onerror 에서 다시 subscribe 요청을 보냈음
+        - 기존  eventSource 내부에서 timeout 으로 끊긴 경우 동일한 id 로 다시 subscribe 요청을 보냄
+        - 따라서 onerror 에서 따로 subscribe 요청을 보낸 것이 새로운 구독이 되어버림 (2의 지수승으로 구독하는 eventSource 가 증가)
+- 백엔드 서버
+    - 기존 타임아웃 설정이 안되어있음
+        - mvc, 서버 순으로 기본값을 적용 (아마 30초 인 듯하다.)
+
+
+**해결 방안에 대해서 적어주세요. (+ 추가/수정된 기능목록)**
+- subscribe 는 한 번만 적용하도록 수정
+- 백엔드에서 timeout 을 3분으로 수정
+- 현재 customerId 는 페이지 띄울때 시간(밀리세컨드 단위)으로 설정
+    - 테스트시에 겹치는 일이 없도록 하기 위함 (나중에 customerId 가 결정되면 그에 맞게 수정 필요)
+
+**관련 로그**
+[caffeine-be 관련 로그](https://github.com/EDD-season2/caffeine/wiki/%5B%EC%A3%BC%EB%AC%B8%EC%9E%90-%EC%95%8C%EB%A6%BC-%EB%B2%84%EA%B7%B8-%EA%B4%80%EB%A0%A8%5D-caffeine-be-%EB%A1%9C%EA%B7%B8)
