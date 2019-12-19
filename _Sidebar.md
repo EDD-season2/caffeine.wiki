@@ -26,8 +26,9 @@
     * [사용하는 api 데이터 예시](https://github.com/EDD-season2/caffeine/wiki/%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-api-%EB%8D%B0%EC%9D%B4%ED%84%B0-(%EC%98%88%EC%8B%9C-%ED%8F%AC%EB%A7%B7))
     * [주문자 관련 이슈 정리](https://github.com/EDD-season2/caffeine/wiki/%5BFE-Customer%5D-%EC%9D%B4%EC%8A%88-%EB%AA%A8%EC%9D%8C)
 
-* [매장 백엔드 관련]
-    * [매장 백엔드 API](https://github.com/EDD-season2/caffeine/wiki/Shop-API-%EC%98%88%EC%8B%9C-(caffeine-be)) 
+* [백엔드 관련]
+    * [매장 백엔드 API](https://github.com/EDD-season2/caffeine/wiki/Shop-API-%EC%98%88%EC%8B%9C-(caffeine-be))
+    * [DbUnit 데이터 추가 방법](https://github.com/EDD-season2/caffeine/wiki/%EA%B0%84%EB%8B%A8%ED%95%9C-DbUnit-%EC%82%AC%EC%9A%A9-%EB%B0%8F-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%B6%94%EA%B0%80-%EB%B0%A9%EB%B2%95) 
 * [배포 관련]
     * [배포 과정](https://github.com/EDD-season2/caffeine/wiki/%EB%B0%B0%ED%8F%AC-%EA%B3%BC%EC%A0%95-%EC%A0%95%EB%A6%AC)
 
