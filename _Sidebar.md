@@ -35,6 +35,7 @@
 회고록
 
 * [2019.12.06](https://github.com/EDD-season2/caffeine/wiki/%5B2019.12.06%5D)
+* [2019.12.13](https://github.com/EDD-season2/caffeine/wiki/12.13-%ED%9A%8C%EA%B3%A0)
 * [2019.12.20](https://github.com/EDD-season2/caffeine/wiki/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0-%EB%B0%8F-%ED%9A%8C%EC%9D%98)
 
 Todo
